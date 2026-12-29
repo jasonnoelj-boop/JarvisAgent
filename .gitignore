@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+.vs/
+
+# Private: chat log, voice recordings, and Jarvis's saved memory and settings
+log.txt
+voice-server.log
+*.wav
+memory.txt
+voice.txt
+pitch.txt
+mute.txt
+
+# Downloaded speech model (large, Jarvis fetches it on first run)
+ggml-*.bin
+
+# Old versions kept on this PC
+*.bak
